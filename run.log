@@ -1,0 +1,8 @@
+2026-07-17T08:44:47 | INFO     | Job started
+2026-07-17T08:44:47 | INFO     | Config loaded — seed=42, window=5, version=v1
+2026-07-17T08:44:47 | INFO     | Set random seed to 42
+2026-07-17T08:44:47 | INFO     | Loaded 10000 rows from data.csv
+2026-07-17T08:44:47 | INFO     | Computed rolling mean (window=5), 4 leading NaN rows
+2026-07-17T08:44:47 | INFO     | Signal: 4989 ones, 5011 zeros
+2026-07-17T08:44:47 | INFO     | Metrics: rows=10000, signal_rate=0.4989, latency=19ms
+2026-07-17T08:44:47 | INFO     | Job finished successfully
